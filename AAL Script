@@ -1,3 +1,7 @@
 if x = 2
 y = 1
 printy
+VERSION 2.0
+Z =3
+RANDCOM CHECK
+PRINT Z
